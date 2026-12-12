@@ -1,3 +1,5 @@
+> **Moved.** This page now lives in [just-barcodes/learn-pages](https://github.com/just-barcodes/learn-pages/tree/main/pages/learn-delta-lake) and is served at https://learn.rupprechter.ch/learn-delta-lake/. This repository is archived.
+
 # Delta Lake Explorer
 
 An interactive visualization of what happens _inside_ a Delta Lake table as you
